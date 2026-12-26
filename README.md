@@ -34,6 +34,8 @@ Local mode ranks sentences using word frequency and returns the highest-ranked s
 - `src/cli.js` provides the command-line interface.
 - `test/` contains automated tests using the Node.js test runner.
 - `examples/` contains sample input.
-- `docs/` contains a static project landing page.
+- `docs/` contains the Briefloom Labs portfolio website and shared local summarizer.
+
+The portfolio is published from `docs/` using GitHub Pages. Open `docs/index.html` locally to preview the site.
 
 Run `npm test` to verify changes. The API tests use a simulated response and do not require credentials.
