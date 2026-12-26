@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Briefloom — Document briefings</title>
+  <style>
+    * { box-sizing: border-box } body { margin: 0; background: #f6f4ed; color: #202d29; font: 18px/1.6 system-ui, sans-serif }
+    main { max-width: 900px; margin: auto; padding: 64px 24px } header { font-weight: 750; letter-spacing: .06em; color: #28634e }
+    h1 { font-size: clamp(42px, 8vw, 76px); line-height: 1.06; letter-spacing: -.055em; margin: 48px 0 20px }
+    p { max-width: 680px } section { margin-top: 36px; border-top: 1px solid #c7cec2; padding-top: 20px }
+    pre { background: #20382e; color: #eff8e9; padding: 20px; border-radius: 12px; overflow: auto; font-size: 15px }
+    .tag { display: inline-block; border: 1px solid #819a8b; border-radius: 30px; padding: 4px 14px; font-size: 14px }
+  </style>
+</head>
+<body><main>
+  <header>BRIEFLOOM</header>
+  <h1>Turn documents into concise briefings.</h1>
+  <p>A developer CLI for extracting key sentences locally, with an optional Claude API integration for generated summaries.</p>
+  <span class="tag">Node.js · Local-first · CLI</span>
+  <section><h2>Get started</h2><pre>node src/cli.js examples/meeting.txt</pre>
+  <p>Add <code>--claude</code> with your Anthropic API key configured to generate a bullet-point summary.</p></section>
+  <section><h2>Built for clarity</h2><p>Local extraction works offline. Claude mode sends your text to the API and may incur usage charges.</p></section>
+</main></body></html>

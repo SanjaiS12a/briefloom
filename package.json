@@ -1,0 +1,9 @@
+{
+  "name": "briefloom",
+  "version": "1.0.0",
+  "description": "A local-first document briefing CLI with optional Claude summaries.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node src/cli.js", "test": "node --test" }
+}
